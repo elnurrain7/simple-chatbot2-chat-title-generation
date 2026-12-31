@@ -1,0 +1,5 @@
+.env
+LLMchatbot/
+__pycache__/
+*.pyc
+.vscode/
